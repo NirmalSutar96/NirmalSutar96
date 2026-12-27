@@ -2,43 +2,58 @@
 
 ### .NET Developer | C# | ASP.NET Core MVC | Web API | SQL Server
 
-I'm a Software Developer focused on building web applications using Microsoft .NET technologies.
-
-I have hands-on internship experience in .NET Development and practical knowledge of developing web applications, REST APIs, database operations, and N-Tier Architecture.
-
-### 👨‍💻 About Me
-
-- 🔭 Interested in ASP.NET Core MVC and Web API Development.
-- 🌱 Currently improving my skills in .NET, C#, SQL Server and Entity Framework Core.
-- 💡 Interested in building scalable and maintainable applications.
-- 🛠️ Familiar with N-Tier Architecture and Stored Procedures.
-- 🚀 Exploring Git, GitHub and Azure DevOps.
-- 🤝 Open to .NET Developer opportunities.
-
-### 💻 Technical Skills
-
-- **Languages:** C#, SQL, JavaScript
-- **Backend:** ASP.NET Core MVC, ASP.NET Core Web API
-- **Database:** SQL Server
-- **ORM:** Entity Framework, Entity Framework Core
-- **Data Access:** ADO.NET, LINQ, Stored Procedures
-- **Frontend:** HTML, CSS, Bootstrap, jQuery, AJAX
-- **Tools:** Visual Studio, SSMS, Postman, Git, GitHub, Azure DevOps
-- **Architecture:** N-Tier Architecture
-
-### 🚀 Projects
-
-- **HRMS:** Human Resource Management System
-- **ERP:** Enterprise Resource Planning System
-- **Entity Framework Core:** Database Operations and CRUD Practice
-- **Web API:** REST API Development and Testing
-
-### 🌐 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/nirmalsutar/
-- GitHub: https://github.com/NirmalSutar96
+I build web applications using Microsoft .NET technologies, with a focus on database-driven applications, REST APIs, and maintainable application architecture.
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+## 👨‍💻 About Me
 
+- 💻 Interested in backend and web application development with .NET.
+- 🧩 Hands-on internship experience in .NET development.
+- 🏗️ Familiar with N-Tier Architecture, REST APIs, and SQL Server.
+- 🌱 Continuously improving my skills in ASP.NET Core, Entity Framework Core, and SQL.
+- 🤝 Open to .NET Developer opportunities.
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | C#, SQL, JavaScript |
+| Backend | ASP.NET Core MVC, ASP.NET Core Web API |
+| Database | Microsoft SQL Server, Stored Procedures |
+| Data Access | ADO.NET, Entity Framework, Entity Framework Core, LINQ |
+| Frontend | HTML5, CSS3, Bootstrap, jQuery, AJAX |
+| Tools | Visual Studio, SSMS, Postman, Git, GitHub, Azure DevOps |
+| Architecture | N-Tier Architecture |
+
+## 🚀 Featured Projects
+
+> Add links only after the corresponding repositories are public and ready for review.
+
+### HRMS – Human Resource Management System
+Human resource application modules such as employee management, attendance, leave, and payroll.
+**Technologies:** ASP.NET MVC, C#, SQL Server, N-Tier Architecture
+
+### ERP – Enterprise Resource Planning
+Business application modules covering master data and purchase workflows.
+**Technologies:** .NET, C#, SQL Server, Stored Procedures
+
+### Entity Framework Core – Database Operations
+Practice project demonstrating database operations using Entity Framework Core.
+**Technologies:** C#, EF Core, SQL Server
+
+## 📚 Currently Improving
+
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL query writing and optimization
+- Git workflows and Azure DevOps
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/nirmalsutar](https://linkedin.com/in/nirmalsutar/)
+- **GitHub:** [github.com/NirmalSutar96](https://github.com/NirmalSutar96)
+
+---
+
+⭐ Thanks for visiting my profile!
